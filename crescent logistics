@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bryan's Website</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #111;
+      color: white;
+    }
+    button {
+      padding: 10px 20px;
+      background: red;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Welcome to My Website 🚀</h1>
+  <p>This site is hosted on GitHub Pages</p>
+
+  <button onclick="alert('You clicked me!')">
+    Click Me
+  </button>
+</body>
+</html>
